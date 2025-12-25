@@ -1,0 +1,32 @@
+@import 'bulma/css/bulma.min.css';
+
+/* Chikichiki Styles */
+body {
+  background-color: #39ff14 !important; /* lime green */
+  color: #ff00ff !important; /* magenta */
+  font-family: 'Comic Sans MS', cursive, sans-serif; /* very weird */
+}
+
+.title {
+  color: #ff00ff !important;
+  text-shadow: 2px 2px #ffff00; /* yellow shadow */
+}
+
+.button.is-primary {
+  background-color: #ff4500 !important; /* orange red */
+  border-color: #000 !important;
+  color: #fff !important;
+}
+
+.box {
+  background-color: #00ffff !important; /* cyan */
+  border: 5px dashed #000;
+}
+
+/* inconsistent spacing */
+  
+  
+.chikichiki-container {
+    padding: 50px;
+    margin: 10px;
+}
